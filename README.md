@@ -25,6 +25,21 @@ The agent can currently:
 
 All of these actions are scoped to the `./calculator` working directory.
 
+### Run demo:
+Line 15 of calculator/pkg/calculator.py has a bug - should have precedence of 1, not 3
+
+You can give the agent a single prompt to fix this, and it will handle the entire process on its own.
+
+```bash
+uv run main.py "fix the bug: 3 + 7 * 2 shouldn't be 20"
+```
+
+This is by:
+1. reading get_files_info and get_file_content to understand the ./calculator directory and find the bug in the relevant files
+2. Call write_file to update the file with the bug fixed
+3. Call run_python_file to run code and confirm the fix
+4. End with a message from llm explaining what it had done
+
 ## Codebase Flow
 
 ```mermaid
