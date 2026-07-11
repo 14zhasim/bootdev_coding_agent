@@ -1,5 +1,7 @@
 # Bootdev Agent
 
+Note to self: lessons.md has personal learnings as a reference
+
 A small CLI coding agent that uses an OpenAI-compatible chat completions API to decide which local function to call, executes that function, and returns the result as a tool message.
 
 The `calculator/` directory is intentionally treated as example code for the agent to inspect, edit, and run. It is not the main project. The main codebase is the agent around it: `main.py`, `call_function.py`, `prompts.py`, and the tool implementations in `functions/`.
