@@ -4,10 +4,10 @@
 
 | Doc                            | Link                                                                                                              | Purpose                                |
 | ------------------------------ | ----------------------------------------------------------------------------------------------------------------- | -------------------------------------- |
-| Function calling guide         | [link](https://developers.openai.com/api/docs/guides/function-calling)                                            | Full tool structure and mental model   |
-| Structured outputs guide       | [link](https://developers.openai.com/api/docs/guides/structured-outputs)                                          | Structuring LLM responses for the user |
 | `completions.create` reference | [link](https://developers.openai.com/api/reference/python/resources/chat/subresources/completions/methods/create) | Request params + response object       |
 | Responses API object reference | `https://platform.openai.com/docs/api-reference/responses/object`                                                 | Response shape for Responses API       |
+| Function calling guide         | [link](https://developers.openai.com/api/docs/guides/function-calling)                                            | Full tool structure and mental model   |
+| Structured outputs guide       | [link](https://developers.openai.com/api/docs/guides/structured-outputs)                                          | Structuring LLM responses for the user |
 
 **Key habit:** request docs and response docs are always separate pages. Read both.
 
